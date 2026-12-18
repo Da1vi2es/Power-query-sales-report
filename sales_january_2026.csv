@@ -1,0 +1,61 @@
+Order ID,Date,Country,Salesperson,Sales Amount
+S01001,2026-01-01,Australia,Mia Chen,385.48
+S01002,2026-01-05,United Kingdom,Amara Okafor,159.34
+S01003,2026-01-19,Australia,Mia Chen,578.02
+S01004,2026-01-07,UK,Amara Okafor,329.95
+S01005,2026-01-18,Australia, Mia Chen ,285.62
+S01006,2026-01-08,Australia,Noah Wilson,613.78
+S01007,2026-01-26,Australia,NOAH WILSON,33.51
+S01008,2026-01-09, united kingdom ,Daniel Reed,228.79
+S01009,2026-01-04,United Kingdom,Daniel Reed,146.56
+S01010,2026-01-12,Nigeria, Tomi Adeyemi ,475.82
+S01011,2026-01-26,Australia,Noah Wilson,81.95
+S01012,2026-01-13,australia,Noah Wilson,128.28
+S01013,2026-01-27,Australia,Noah Wilson,848.97
+S01014,2026-01-19,Australia,NOAH WILSON,277.03
+S01015,2026-01-02,Australia, Mia Chen ,323.71
+S01016,2026-01-28,NIGERIA,Tomi Adeyemi,157.38
+S01017,2026-01-15,Nigeria,Ada Nwosu,503.19
+S01018,2026-01-12,United Kingdom,Daniel Reed,299.60
+S01019,2026-01-23,Australia,Noah Wilson,118.58
+S01020,2026-01-06,australia, Mia Chen ,630.89
+S01021,2026-01-21,Nigeria,ADA NWOSU,755.00
+S01022,2026-01-27,United Kingdom,Daniel Reed,98.31
+S01023,2026-01-26,United Kingdom,Amara Okafor,438.47
+S01024,2026-01-07,NIGERIA,Ada Nwosu,768.41
+S01025,2026-01-07,Australia, Noah Wilson ,679.35
+S01026,2026-01-05,Nigeria,Ada Nwosu,372.18
+S01027,2026-01-24,United Kingdom,Amara Okafor,760.79
+S01028,2026-01-19, Australia ,NOAH WILSON,548.50
+S01029,2026-01-05,Nigeria,Tomi Adeyemi,692.84
+S01030,2026-01-25,Nigeria, Tomi Adeyemi ,86.75
+S01031,2026-01-21,United Kingdom,Amara Okafor,234.69
+S01032,2026-01-13,australia,Noah Wilson,525.19
+S01033,2026-01-17,Australia,Noah Wilson,354.53
+S01034,2026-01-22,Australia,Mia Chen,175.14
+S01035,2026-01-25,Australia,NOAH WILSON,470.87
+S01036,2026-01-06, united kingdom ,Daniel Reed,619.70
+S01037,2026-01-17,United Kingdom,Daniel Reed,259.16
+S01038,2026-01-28,Australia,Mia Chen,844.59
+S01039,2026-01-05,Nigeria,Tomi Adeyemi,515.09
+S01040,2026-01-16, united kingdom , Amara Okafor ,50.52
+S01041,2026-01-27,United Kingdom,Daniel Reed,428.06
+S01042,2026-01-08,United Kingdom,AMARA OKAFOR,768.64
+S01043,2026-01-24,United Kingdom,Amara Okafor,661.99
+S01044,2026-01-22,UK,Amara Okafor,647.96
+S01045,2026-01-09,Australia, Mia Chen ,716.63
+S01046,2026-01-07,Australia,Noah Wilson,731.86
+S01047,2026-01-23,Australia,Mia Chen,433.57
+S01048,2026-01-17, Nigeria ,Ada Nwosu,616.77
+S01049,2026-01-08,United Kingdom,AMARA OKAFOR,108.92
+S01050,2026-01-19,Nigeria, Tomi Adeyemi ,751.03
+S01051,2026-01-01,United Kingdom,Amara Okafor,118.05
+S01052,2026-01-03,australia,Mia Chen,66.17
+S01053,2026-01-17,Nigeria,Tomi Adeyemi,336.95
+S01054,2026-01-07,Nigeria,Ada Nwosu,731.78
+S01055,2026-01-08,United Kingdom, Daniel Reed ,644.93
+S01056,2026-01-04,NIGERIA,TOMI ADEYEMI,589.98
+S01057,2026-01-14,Nigeria,Ada Nwosu,637.13
+S01058,2026-01-22,Australia,Mia Chen,153.99
+S01059,2026-01-24,United Kingdom,Daniel Reed,469.73
+S01060,2026-01-07,UK, Amara Okafor ,727.92
